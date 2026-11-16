@@ -14,4 +14,9 @@ return {
 			sort_by = "insert_after_current",
 		},
 	},
+	config = function(_, opts)
+		require("bufferline").setup(opts)
+		vim.keymap.set("n", "[b", "<cmd>BufferLineCyclePrev<cr>")
+		vim.keymap.set("n", "]b", "<cmd>BufferLineCycleNext<cr>")
+	end,
 }
