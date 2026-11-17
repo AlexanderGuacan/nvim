@@ -76,7 +76,7 @@ corepack enable pnpm
 Install the tools required by the configuration with Homebrew:
 
 ```bash
-brew install tree-sitter-cli ripgrep fd
+brew install tree-sitter-cli ripgrep fd lazygit
 ```
 
 Install additional system utilities with `apt`:

@@ -67,6 +67,13 @@ return {
 			end,
 			desc = "Quickfix list",
 		},
+		{
+			"<leader>gg",
+			function()
+				Snacks.lazygit()
+			end,
+			desc = "Lazygit",
+		},
 
 		-- Search
 		{
