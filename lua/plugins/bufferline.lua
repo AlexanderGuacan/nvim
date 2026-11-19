@@ -5,13 +5,16 @@ return {
 	opts = {
 		options = {
 			show_buffer_close_icons = false,
-			show_tab_indicators = false,
+			sort_by = "insert_after_current",
+			indicator = {
+				style = "underline",
+			},
+			separator_style = "slant",
 			diagnostics = "nvim_lsp",
 			diagnostics_indicator = function(_, level)
 				local icon = level:match("error") and "" or (level:match("warning") and "" or "")
 				return icon
 			end,
-			sort_by = "insert_after_current",
 		},
 	},
 	config = function(_, opts)
