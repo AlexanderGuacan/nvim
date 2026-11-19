@@ -16,6 +16,7 @@ return {
 			markdown = { "prettier" },
 			typescript = { "prettier" },
 			typescriptreact = { "prettier" },
+			xml = { "xmlformatter" },
 		},
 		format_on_save = {
 			timeout_ms = 3000,
