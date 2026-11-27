@@ -14,6 +14,7 @@ return {
 			json = { "prettier", "jq", stop_after_first = true },
 			lua = { "stylua" },
 			markdown = { "prettier" },
+			python = { "ruff" },
 			typescript = { "prettier" },
 			typescriptreact = { "prettier" },
 			xml = { "xmlformatter" },

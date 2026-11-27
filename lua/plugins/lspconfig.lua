@@ -19,6 +19,7 @@ return {
 				"lua_ls",
 				"markdown_oxide",
 				"neocmake",
+				"pyright",
 				"tailwindcss",
 				"ts_ls",
 			},
