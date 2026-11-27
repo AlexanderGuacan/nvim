@@ -22,10 +22,6 @@ local notifier = {
 	top_down = false,
 }
 
-local statuscolumn = {
-	enabled = true,
-}
-
 return {
 	"folke/snacks.nvim",
 	dependencies = {
@@ -41,7 +37,7 @@ return {
 		input = { enabled = true },
 		notifier = notifier,
 		picker = picker,
-		statuscolumn = statuscolumn,
+		statuscolumn = { enabled = true },
 		words = { enabled = true },
 	},
 	keys = {
@@ -258,6 +254,22 @@ return {
 				Snacks.picker.search_history()
 			end,
 			desc = "Search History",
+		},
+		{
+			"<c-/>",
+			function()
+				Snacks.terminal()
+			end,
+			mode = { "n", "t" },
+			desc = "Toggle Terminal",
+		},
+		{
+			"<c-_>",
+			function()
+				Snacks.terminal()
+			end,
+			mode = { "n", "t" },
+			desc = "which_key_ignore",
 		},
 		{
 			"]]",
