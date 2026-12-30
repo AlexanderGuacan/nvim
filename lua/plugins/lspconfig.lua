@@ -17,7 +17,6 @@ return {
 				"eslint",
 				"html",
 				"lua_ls",
-				"markdown_oxide",
 				"neocmake",
 				"pyright",
 				"tailwindcss",
