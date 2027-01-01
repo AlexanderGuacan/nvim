@@ -14,14 +14,14 @@ return {
 			json = { "prettier", "jq", stop_after_first = true },
 			lua = { "stylua" },
 			markdown = { "prettier" },
-			python = { "ruff" },
+			python = { "ruff_format" },
 			typescript = { "prettier" },
 			typescriptreact = { "prettier" },
 			xml = { "xmlformatter" },
 		},
 		format_on_save = {
 			timeout_ms = 3000,
-			lsp_format = true,
+			lsp_format = "fallback",
 		},
 	},
 	init = function()
